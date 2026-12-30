@@ -1,0 +1,15 @@
+{
+  "name": "dead-code-finder",
+  "description": "Claude Code plugins for keeping codebases clean.",
+  "owner": {
+    "name": "praveenmalakar"
+  },
+  "plugins": [
+    {
+      "name": "dead-code-finder",
+      "source": "./",
+      "description": "Report unused and leftover code in JavaScript and TypeScript projects: unused files, exports and packages, commented-out code, old copies and demo data. Read-only, with a comparison against the last run.",
+      "version": "0.1.0"
+    }
+  ]
+}

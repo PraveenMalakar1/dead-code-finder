@@ -1,0 +1,11 @@
+{
+  "name": "dead-code-finder",
+  "version": "0.1.0",
+  "description": "Report unused and leftover code in JavaScript and TypeScript projects: unused files, exports and packages, commented-out code, old copies and demo data. Read-only, with a comparison against the last run.",
+  "author": {
+    "name": "praveenmalakar"
+  },
+  "repository": "https://github.com/PraveenMalakar1/dead-code-finder",
+  "license": "MIT",
+  "keywords": ["dead-code", "unused", "cleanup", "knip", "typescript", "nextjs"]
+}
