@@ -23,11 +23,29 @@ Every run is compared with the previous one: items are marked **NEW**, and a "Cl
 
 ## Install
 
-Inside Claude Code:
+From a terminal (works everywhere, including for VS Code users):
+
+```
+claude plugin marketplace add PraveenMalakar1/dead-code-finder
+claude plugin install dead-code-finder@dead-code-finder
+```
+
+Or inside Claude Code in the terminal:
 
 ```
 /plugin marketplace add PraveenMalakar1/dead-code-finder
 /plugin install dead-code-finder@dead-code-finder
+```
+
+In the VS Code extension, `/plugin` with arguments does not run: send `/plugin` on its own and add the marketplace `PraveenMalakar1/dead-code-finder` from the menu, or use the terminal commands above.
+
+After installing, reload VS Code (**Developer: Reload Window**) or start a new Claude Code session so `/dead-code-finder` appears.
+
+To update to the latest version later:
+
+```
+claude plugin marketplace update dead-code-finder
+claude plugin update dead-code-finder@dead-code-finder
 ```
 
 To try a local checkout:
